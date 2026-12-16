@@ -1,0 +1,58 @@
+GPU GOD: files inside GPU-GOD-1.0.4-win-x64-app.zip
+Download: 153840661 bytes, SHA-256 30a333327f4fd97e0f0960c4dc57ab3a4819bc8bcdb273da04da7e1f76ed3538
+53 files, 342088212 bytes unpacked
+
+     bytes  path
+ 250823680  GPU GOD.exe
+      1096  LICENSE
+   5716797  LICENSES.chromium.html
+    568479  chrome_100_percent.pak
+    927818  chrome_200_percent.pak
+   4753864  d3dcompiler_47.dll
+  25784320  dxcompiler.dll
+    425472  electron_wer.dll
+   3097600  ffmpeg.dll
+  10824576  icudtl.dat
+    585046  locales/en-GB.pak
+    592299  locales/en-US.pak
+  13225243  resources.pak
+     83442  resources/app/assets/gpu-god.ico
+     33823  resources/app/assets/logo.png
+      1205  resources/app/engine-win.cjs
+     16936  resources/app/gpugod-setup.ps1
+     11953  resources/app/lib/pdownload.cjs
+      9081  resources/app/lib/runtime.cjs
+      1651  resources/app/loading.html
+   3417409  resources/app/localai-server.cjs
+     21019  resources/app/main.cjs
+      6295  resources/app/ollama.cjs
+        94  resources/app/package.json
+       622  resources/app/preload.cjs
+     21243  resources/app/public/apple-touch-icon.png
+    119408  resources/app/public/assets/index-Bukjb4Uj.css
+    922721  resources/app/public/assets/index-Bx_7HGU4.js
+     40047  resources/app/public/brand/gg-icon.png
+     43432  resources/app/public/brand/gpu-god-wordmark-on-light.png
+     46967  resources/app/public/brand/gpu-god-wordmark.png
+      5879  resources/app/public/favicon.ico
+       701  resources/app/public/icons/favicon-16.png
+      1855  resources/app/public/icons/favicon-32.png
+     29574  resources/app/public/icons/icon-192.png
+     48212  resources/app/public/icons/icon-256.png
+    171825  resources/app/public/icons/icon-512.png
+       986  resources/app/public/index.html
+       588  resources/app/public/manifest.webmanifest
+       680  resources/app/server-launcher.cjs
+       132  resources/app/update-config.json
+      4233  resources/app/update-lean.cjs
+      2597  resources/app/updater-win.cjs
+      7310  resources/app/updater.cjs
+       648  resources/bundled/engine-manifest.json
+  12150158  resources/bundled/safety/nudenet-320n.onnx
+       164  resources/bundled/seeds.json
+    374568  snapshot_blob.bin
+    753600  v8_context_snapshot.bin
+         6  version
+   5453312  vk_swiftshader.dll
+       106  vk_swiftshader_icd.json
+    957440  vulkan-1.dll
