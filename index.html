@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>GPU GOD: AI models on your own computer</title>
-    <meta name="description" content="GPU GOD runs AI models on your own computer, offline. Download for macOS (Apple Silicon)." />
+    <meta name="description" content="Run AI models on your own computer, and use the cloud and the web when you need to. Download for macOS (Apple Silicon) and Windows." />
     <link rel="icon" href="assets/favicon.ico" sizes="any" />
     <link rel="stylesheet" href="style.css" />
   </head>
@@ -18,11 +18,8 @@
     <main>
       <section class="hero">
         <img class="app-icon" src="assets/gg-icon.png" alt="" width="96" height="96" />
-        <h1>AI models on your own computer, offline.</h1>
-        <p class="tagline">
-          GPU GOD is a private AI app for chat, images and PDFs. Your models run on your own computer, so your questions and files stay with
-          you and keep working without an internet connection.
-        </p>
+        <h1>Run AI models on your own computer, and use the cloud and the web when you need to.</h1>
+        <p class="tagline">GPU GOD is a private AI app for chat, images and PDFs. Your chats and files stay on your own computer.</p>
         <a class="btn primary" href="#download">Download</a>
       </section>
 
@@ -40,8 +37,10 @@
             <p class="meta">Version <span id="mac-version">1.0.0</span> · <span id="mac-size">459 MB</span></p>
             <a class="btn primary" id="mac-download" href="https://github.com/sonjamesg/gpu-god-releases/releases/download/v1.0.0/GPU-GOD-1.0.0-mac-arm64.dmg">Download for Mac</a>
             <p class="note">
-              Open the .dmg and drag GPU GOD into Applications. The first time, right-click GPU GOD and choose <b>Open</b>, then
-              <b>Open</b> again.
+              Open the .dmg and drag GPU GOD into Applications, then open it. On macOS 15 and later, including macOS 26, the first time
+              macOS says it can't verify GPU GOD: click <b>Done</b> (not Move to Bin). Then open <b>System Settings &gt; Privacy &amp;
+              Security</b>, scroll down, click <b>Open Anyway</b>, enter your password, then click <b>Open</b>. On macOS 12 to 14,
+              right-click GPU GOD in Applications and choose <b>Open</b>, then <b>Open</b> again.
             </p>
             <p class="note muted">Needs macOS 12 or later on an Apple Silicon Mac (M1 or newer). Later updates install from inside the app.</p>
           </article>
@@ -62,6 +61,61 @@
         </div>
       </section>
 
+      <section id="safe" class="safe">
+        <h2>Is it safe?</h2>
+        <p class="muted">
+          The downloads are not code-signed yet (no Apple Developer ID or Windows code-signing certificate), which is why macOS and
+          Windows show a warning the first time. You can check that a download is exactly the file published here by comparing its
+          SHA-256 fingerprint, see its VirusTotal report, and see every file inside it.
+        </p>
+        <div class="safe-list" id="safe-list">
+          <article class="card safe-card" data-file="GPU-GOD-1.0.0-mac-arm64.dmg">
+            <h3>Mac disk image (.dmg)</h3>
+            <p class="meta">GPU-GOD-1.0.0-mac-arm64.dmg · 459,374,366 bytes</p>
+            <p class="hashlabel">SHA-256</p>
+            <code class="hash">a4c8df831d4869902c9c12f0bcc99f70c332edbf7361a22b976bcc0d51fceef6</code>
+            <p class="links"><a href="safety/SHA256SUMS-GPU-GOD-1.0.0-mac-arm64.dmg.txt">Checksum file</a> · <a href="https://www.virustotal.com/gui/file/a4c8df831d4869902c9c12f0bcc99f70c332edbf7361a22b976bcc0d51fceef6" target="_blank" rel="noopener">VirusTotal report</a> · <a href="safety/filelist-GPU-GOD-1.0.0-mac-arm64.dmg.txt">Full file list (3,892 files)</a></p>
+          </article>
+          <article class="card safe-card" data-file="GPU-GOD-1.0.0-mac-arm64.zip">
+            <h3>Mac update file (.zip)</h3>
+            <p class="meta">GPU-GOD-1.0.0-mac-arm64.zip · 421,647,612 bytes</p>
+            <p class="hashlabel">SHA-256</p>
+            <code class="hash">5548899987983eab7730f2c0575bd87a19e27e2212c3fc35c9d4d934b8291b2b</code>
+            <p class="links"><a href="safety/SHA256SUMS-GPU-GOD-1.0.0-mac-arm64.zip.txt">Checksum file</a> · <a href="https://www.virustotal.com/gui/file/5548899987983eab7730f2c0575bd87a19e27e2212c3fc35c9d4d934b8291b2b" target="_blank" rel="noopener">VirusTotal report</a> · <a href="safety/filelist-GPU-GOD-1.0.0-mac-arm64.zip.txt">Full file list (8,466 files, including macOS metadata files)</a></p>
+          </article>
+          <article class="card safe-card" data-file="GPU-GOD-1.0.0-win-x64-setup.exe">
+            <h3>Windows installer (.exe)</h3>
+            <p class="meta">GPU-GOD-1.0.0-win-x64-setup.exe · 1,113,649,488 bytes</p>
+            <p class="hashlabel">SHA-256</p>
+            <code class="hash">d447b61bc4f0d85b8f78195fed7553491f14ee577184368c3c5dd66ca4133bdc</code>
+            <p class="links"><a href="safety/SHA256SUMS-GPU-GOD-1.0.0-win-x64-setup.exe.txt">Checksum file</a> · <a href="https://www.virustotal.com/gui/file/d447b61bc4f0d85b8f78195fed7553491f14ee577184368c3c5dd66ca4133bdc" target="_blank" rel="noopener">VirusTotal report</a> · <a href="safety/filelist-GPU-GOD-1.0.0-win-x64-setup.exe.txt">Full file list (3,651 files)</a></p>
+          </article>
+        </div>
+        <p class="note muted">
+          To check a download yourself: on a Mac, run <code>shasum -a 256</code> followed by the file name in Terminal; on Windows, run
+          <code>certutil -hashfile</code> followed by the file name and <code>SHA256</code> in Command Prompt. The result should match the
+          fingerprint above.
+        </p>
+        <p class="note muted">
+          The VirusTotal links open VirusTotal's lookup for each file's fingerprint. VirusTotal only shows a report once a file has been
+          uploaded or scanned there; if it says the file was not found, it has not been scanned yet.
+        </p>
+
+        <h3 class="sub">What it connects to</h3>
+        <p class="muted">Checked against the app's code. GPU GOD has no telemetry or analytics. It connects to the internet only for these things:</p>
+        <ul class="connects">
+          <li><b>Model downloads.</b> When you choose a model and click Install, the built-in Ollama engine downloads it from Ollama's model library. Nothing is downloaded until you click.</li>
+          <li><b>Update check.</b> The installed app asks the public GitHub releases page for the newest version 4 seconds after it starts and every 6 hours. An update downloads only when you click the update pill.</li>
+          <li><b>Web search.</b> When web search is used, your search goes to DuckDuckGo (with Bing as the fallback), or to Brave Search, Tavily or Ollama web search if you add one of those keys.</li>
+          <li><b>Cloud AI providers.</b> Only if you add your own API key and choose that provider: ChatGPT (OpenAI), Grok (xAI), Claude (Anthropic), or another OpenAI-compatible server you set up. Your keys are stored on your computer and sent only to that provider.</li>
+          <li><b>Modal (cloud image generation).</b> Only if you connect your own Modal account and choose to generate images there.</li>
+          <li><b>Custom image server.</b> Only if you set one up in Settings &gt; Image Generation; it can be on this computer or another address you enter.</li>
+          <li><b>Optional tools you install.</b> Face Swap downloads its models from GitHub and Hugging Face, GIF face swap downloads its safety model from GitHub if it is missing (it is included in the Mac and Windows apps), and Animate downloads RIFE from GitHub. On a Mac, installing the image engine downloads uv from astral.sh if needed, and image models come from Hugging Face. These happen only when you install or use those tools.</li>
+          <li><b>Planner font.</b> The Jost font is included in the Mac and Windows apps; otherwise it is downloaded from GitHub (google/fonts) when a planner needs it.</li>
+          <li><b>Websites you work on.</b> If you connect a WordPress site, GPU GOD talks to that site. If you ask it to read or screenshot a web page, it loads that page. Websites you build can load pictures from picsum.photos and fonts from Google Fonts when opened.</li>
+        </ul>
+      </section>
+
       <section class="gallery">
         <h2>A look inside</h2>
         <p class="muted">Screenshots from a fresh install, before any models are added.</p>
@@ -80,6 +134,13 @@
       </section>
     </main>
 
+    <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot viewer">
+      <button class="lb-btn lb-close" type="button" aria-label="Close">&times;</button>
+      <button class="lb-btn lb-prev" type="button" aria-label="Previous screenshot">&#8249;</button>
+      <figure class="lb-figure"><img id="lb-img" alt="" /><figcaption><span id="lb-caption"></span> <span class="lb-count" id="lb-count"></span></figcaption></figure>
+      <button class="lb-btn lb-next" type="button" aria-label="Next screenshot">&#8250;</button>
+    </div>
+
     <footer><p>GPU GOD · Runs on your own computer.</p></footer>
 
     <script>
@@ -97,5 +158,6 @@
         });
       })();
     </script>
+    <script src="site-extras.js"></script>
   </body>
 </html>

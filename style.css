@@ -94,3 +94,42 @@ figure { margin: 0; background: var(--panel); border: 1px solid var(--border); b
 figure img { display: block; width: 100%; height: auto; }
 figcaption { padding: 9px 14px; font-weight: 600; font-size: 14px; }
 footer { text-align: center; color: var(--muted); font-size: 13px; padding: 20px; border-top: 1px solid var(--border); }
+
+/* Is it safe? */
+.safe-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+.safe-card h3 { margin-top: 0; }
+.hashlabel { margin: 0 0 4px; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; color: var(--muted); }
+.hash { display: block; font: 12.5px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: var(--panel2); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; overflow-wrap: anywhere; user-select: all; }
+.links { font-size: 13.5px; margin: 12px 0 0; }
+.sub { margin-top: 30px; }
+.connects { padding-left: 20px; margin: 8px 0 0; }
+.connects li { margin: 0 0 8px; }
+.note code, .connects code { font-size: 12.5px; }
+
+/* Screenshot lightbox */
+body.lb-open { overflow: hidden; }
+.gallery .grid figure a { cursor: zoom-in; }
+.lightbox { position: fixed; inset: 0; z-index: 50; display: flex; align-items: center; justify-content: center; background: rgba(0, 0, 0, 0.9); padding: 56px 72px; touch-action: pan-y; }
+.lightbox[hidden] { display: none; }
+.lb-figure { margin: 0; max-width: 100%; max-height: 100%; display: flex; flex-direction: column; align-items: center; background: none; border: 0; border-radius: 0; overflow: visible; }
+.lb-figure img { max-width: 100%; max-height: calc(100vh - 150px); width: auto; height: auto; border-radius: 10px; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6); }
+.lb-figure figcaption { color: #e8eaf0; padding: 12px 8px 0; text-align: center; }
+.lb-count { color: #a9afc0; font-weight: 500; margin-left: 8px; white-space: nowrap; }
+.lb-btn { position: absolute; width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, 0.25); background: rgba(20, 22, 24, 0.8); color: #fff; font-size: 28px; line-height: 1; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+.lb-btn:hover, .lb-btn:focus-visible { background: rgba(60, 64, 68, 0.95); outline: 2px solid var(--accent); }
+.lb-close { top: 14px; right: 16px; font-size: 30px; }
+.lb-prev { left: 14px; top: 50%; transform: translateY(-50%); }
+.lb-next { right: 14px; top: 50%; transform: translateY(-50%); }
+@media (max-width: 640px) {
+  h1 { font-size: 30px; }
+  .lightbox { padding: 60px 10px 20px; }
+  .lb-prev, .lb-next { top: auto; bottom: 14px; transform: none; }
+  .lb-prev { left: 20px; }
+  .lb-next { right: 20px; }
+  .lb-figure img { max-height: calc(100vh - 190px); }
+}
+/* On phones the screenshot fills the width so it stays readable. */
+@media (max-width: 640px) {
+  .lb-figure, .lb-figure img { width: 100%; }
+  .lb-figure img { max-height: calc(100vh - 200px); object-fit: contain; }
+}

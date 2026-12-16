@@ -1,0 +1,38 @@
+{
+  "downloads": [
+    {
+      "name": "GPU-GOD-1.0.0-mac-arm64.dmg",
+      "kind": "mac-dmg",
+      "version": "1.0.0",
+      "size": 459374366,
+      "sha256": "a4c8df831d4869902c9c12f0bcc99f70c332edbf7361a22b976bcc0d51fceef6",
+      "virustotal": "https://www.virustotal.com/gui/file/a4c8df831d4869902c9c12f0bcc99f70c332edbf7361a22b976bcc0d51fceef6",
+      "fileList": "filelist-GPU-GOD-1.0.0-mac-arm64.dmg.txt",
+      "files": 3892,
+      "unpackedBytes": 1122114132
+    },
+    {
+      "name": "GPU-GOD-1.0.0-mac-arm64.zip",
+      "kind": "mac-zip",
+      "version": "1.0.0",
+      "size": 421647612,
+      "sha256": "5548899987983eab7730f2c0575bd87a19e27e2212c3fc35c9d4d934b8291b2b",
+      "virustotal": "https://www.virustotal.com/gui/file/5548899987983eab7730f2c0575bd87a19e27e2212c3fc35c9d4d934b8291b2b",
+      "fileList": "filelist-GPU-GOD-1.0.0-mac-arm64.zip.txt",
+      "files": 8466,
+      "unpackedBytes": 1121989295
+    },
+    {
+      "name": "GPU-GOD-1.0.0-win-x64-setup.exe",
+      "kind": "win-setup",
+      "version": "1.0.0",
+      "size": 1113649488,
+      "sha256": "d447b61bc4f0d85b8f78195fed7553491f14ee577184368c3c5dd66ca4133bdc",
+      "virustotal": "https://www.virustotal.com/gui/file/d447b61bc4f0d85b8f78195fed7553491f14ee577184368c3c5dd66ca4133bdc",
+      "fileList": "filelist-GPU-GOD-1.0.0-win-x64-setup.exe.txt",
+      "files": 3651,
+      "unpackedBytes": 1117053073
+    }
+  ],
+  "generated": "2026-12-16T15:09:51.588Z"
+}
