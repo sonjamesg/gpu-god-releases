@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GPU GOD: AI models on your own computer</title>
+    <meta name="description" content="GPU GOD runs AI models on your own computer, offline. Download for macOS (Apple Silicon)." />
+    <link rel="icon" href="assets/favicon.ico" sizes="any" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <img class="logo logo-dark" src="assets/gpu-god-wordmark.png" alt="GPU GOD" width="220" height="36" />
+      <img class="logo logo-light" src="assets/gpu-god-wordmark-on-light.png" alt="GPU GOD" width="220" height="36" />
+      <button class="theme" id="theme" type="button" aria-label="Switch between dark and light">Light / dark</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img class="app-icon" src="assets/gg-icon.png" alt="" width="96" height="96" />
+        <h1>AI models on your own computer, offline.</h1>
+        <p class="tagline">
+          GPU GOD is a private AI app for chat, images and PDFs. Your models run on your own computer, so your questions and files stay with
+          you and keep working without an internet connection.
+        </p>
+        <a class="btn primary" href="#download">Download</a>
+      </section>
+
+      <section id="download" class="downloads">
+        <h2>Download</h2>
+        <div class="cards">
+          <article class="card">
+            <svg class="os" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                fill="currentColor"
+                d="M16.37 12.68c-.02-2.2 1.8-3.26 1.88-3.31-1.02-1.5-2.62-1.7-3.18-1.72-1.35-.14-2.64.8-3.33.8-.69 0-1.75-.78-2.87-.76-1.48.02-2.84.86-3.6 2.18-1.54 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.24 2.74 2.2 1.1-.04 1.52-.71 2.85-.71 1.33 0 1.7.71 2.87.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.4 1.2-2.46-.03-.01-2.29-.88-2.31-3.54zM14.2 6.2c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.31-.56.65-1.05 1.68-.92 2.67.97.08 1.96-.49 2.56-1.22z"
+              />
+            </svg>
+            <h3>macOS (Apple Silicon)</h3>
+            <p class="meta">Version <span id="mac-version">1.0.0</span> · <span id="mac-size">438 MB</span></p>
+            <a class="btn primary" id="mac-download" href="https://github.com/sonjamesg/gpu-god-releases/releases/download/v1.0.0/GPU-GOD-1.0.0-mac-arm64.dmg">Download for Mac</a>
+            <p class="note">
+              Open the .dmg and drag GPU GOD into Applications. The first time, right-click GPU GOD and choose <b>Open</b>, then
+              <b>Open</b> again.
+            </p>
+            <p class="note muted">Needs macOS 12 or later on an Apple Silicon Mac (M1 or newer). Later updates install from inside the app.</p>
+          </article>
+
+          <article class="card soon">
+            <svg class="os" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="currentColor" d="M3 5.4 10.4 4.3v7.2H3V5.4zm8.4-1.25L21 2.9v8.6h-9.6V4.15zM3 12.5h7.4v7.2L3 18.6v-6.1zm8.4 0H21v8.6l-9.6-1.25V12.5z" />
+            </svg>
+            <h3>Windows — coming soon</h3>
+            <p class="meta">Version <span id="win-version">—</span></p>
+            <span class="btn disabled" aria-disabled="true">Coming soon</span>
+            <p class="note muted">A Windows version is on the way.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="gallery">
+        <h2>A look inside</h2>
+        <p class="muted">Screenshots from a fresh install, before any models are added.</p>
+        <div class="grid">
+          <figure><a href="gallery/chat.png"><img src="gallery/chat.png" alt="Chat, first launch with no models yet" loading="lazy" /></a><figcaption>Chat</figcaption></figure>
+          <figure><a href="gallery/choose-your-models.png"><img src="gallery/choose-your-models.png" alt="Choose your models window on first launch" loading="lazy" /></a><figcaption>Choose your models</figcaption></figure>
+          <figure><a href="gallery/models.png"><img src="gallery/models.png" alt="Models page" loading="lazy" /></a><figcaption>Models</figcaption></figure>
+          <figure><a href="gallery/library.png"><img src="gallery/library.png" alt="Empty Library" loading="lazy" /></a><figcaption>Library</figcaption></figure>
+          <figure><a href="gallery/pdf-editor.png"><img src="gallery/pdf-editor.png" alt="PDF Editor tools" loading="lazy" /></a><figcaption>PDF Editor</figcaption></figure>
+          <figure><a href="gallery/pdf-arrange.png"><img src="gallery/pdf-arrange.png" alt="PDF Editor, Arrange &amp; reorder" loading="lazy" /></a><figcaption>PDF Editor: Arrange</figcaption></figure>
+          <figure><a href="gallery/pdf-create.png"><img src="gallery/pdf-create.png" alt="PDF Editor, Create planners and calendars" loading="lazy" /></a><figcaption>PDF Editor: Create</figcaption></figure>
+          <figure><a href="gallery/projects.png"><img src="gallery/projects.png" alt="Projects" loading="lazy" /></a><figcaption>Projects</figcaption></figure>
+          <figure><a href="gallery/build-log.png"><img src="gallery/build-log.png" alt="Build Log" loading="lazy" /></a><figcaption>Build Log</figcaption></figure>
+          <figure><a href="gallery/settings.png"><img src="gallery/settings.png" alt="Settings" loading="lazy" /></a><figcaption>Settings</figcaption></figure>
+        </div>
+      </section>
+    </main>
+
+    <footer><p>GPU GOD · Runs on your own computer.</p></footer>
+
+    <script>
+      // Follow the system look; the button switches between dark and light.
+      (function () {
+        var root = document.documentElement;
+        var saved = null;
+        try { saved = localStorage.getItem('gpugod-site-theme'); } catch (e) {}
+        var light = saved ? saved === 'light' : window.matchMedia('(prefers-color-scheme: light)').matches;
+        root.setAttribute('data-theme', light ? 'light' : 'dark');
+        document.getElementById('theme').addEventListener('click', function () {
+          light = root.getAttribute('data-theme') !== 'light';
+          root.setAttribute('data-theme', light ? 'light' : 'dark');
+          try { localStorage.setItem('gpugod-site-theme', light ? 'light' : 'dark'); } catch (e) {}
+        });
+      })();
+    </script>
+  </body>
+</html>

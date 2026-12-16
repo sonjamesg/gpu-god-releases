@@ -1,0 +1,96 @@
+/* GPU GOD download page. Colours and fonts match the app (web/src/styles/base.css). */
+:root {
+  color-scheme: dark;
+  --on-accent: #0a0f03;
+  --bg: #060708;
+  --panel: #0e1011;
+  --panel2: #161a1b;
+  --text: #e8eaf0;
+  --muted: #8d93a5;
+  --border: #23282a;
+  --accent: #8ef019;
+  --accent2: #6fd10a;
+  --shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+}
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f6f7fb;
+  --panel: #fff;
+  --panel2: #eef0f6;
+  --text: #1b1e27;
+  --muted: #6a7186;
+  --border: #dfe2ec;
+  --accent: #3f9b00;
+  --accent2: #327d00;
+  --shadow: 0 8px 30px rgba(30, 40, 80, 0.12);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 15px/1.55 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+a { color: var(--accent); }
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 18px 20px;
+}
+.logo { height: 36px; width: auto; }
+.logo-light { display: none; }
+:root[data-theme='light'] .logo-dark { display: none; }
+:root[data-theme='light'] .logo-light { display: block; }
+main { max-width: 1080px; margin: 0 auto; padding: 0 20px 40px; }
+h1 { font-size: 40px; line-height: 1.15; margin: 18px 0 10px; }
+h2 { font-size: 24px; margin: 0 0 14px; }
+h3 { font-size: 19px; margin: 10px 0 4px; }
+.hero { text-align: center; padding: 36px 0 44px; }
+.app-icon { width: 96px; height: 96px; }
+.tagline { max-width: 640px; margin: 0 auto 22px; color: var(--muted); font-size: 17px; }
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--panel2);
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.btn.primary:hover { background: var(--accent2); }
+.btn.disabled { opacity: 0.55; cursor: default; }
+.theme {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: var(--muted);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+section { margin-bottom: 48px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: var(--shadow);
+}
+.card.soon { opacity: 0.85; }
+.os { width: 40px; height: 40px; color: var(--text); }
+.meta { margin: 0 0 14px; color: var(--muted); }
+.note { font-size: 13.5px; margin: 14px 0 0; }
+.muted { color: var(--muted); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; }
+figure { margin: 0; background: var(--panel); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; }
+figure img { display: block; width: 100%; height: auto; }
+figcaption { padding: 9px 14px; font-weight: 600; font-size: 14px; }
+footer { text-align: center; color: var(--muted); font-size: 13px; padding: 20px; border-top: 1px solid var(--border); }
