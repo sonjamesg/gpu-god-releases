@@ -81,9 +81,9 @@
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (j) {
         if (!j || !Array.isArray(j.downloads)) return;
-        var titles = { 'mac-dmg': 'Mac disk image (.dmg)', 'mac-zip': 'Mac update file (.zip)', 'win-setup': 'Windows installer (.exe)' };
+        var titles = { 'mac-dmg': 'Mac disk image (.dmg)', 'mac-zip': 'Mac update file (.zip)', 'win-setup': 'Windows installer (.exe)', 'win-app': 'Windows program files (.zip, downloaded by the installer and by updates)' };
         Array.prototype.slice.call(list.querySelectorAll('.safe-card')).forEach(function (card) {
-          var kind = /\.dmg$/.test(card.dataset.file) ? 'mac-dmg' : /\.zip$/.test(card.dataset.file) ? 'mac-zip' : 'win-setup';
+          var kind = card.dataset.kind || (/\.dmg$/.test(card.dataset.file) ? 'mac-dmg' : /\.zip$/.test(card.dataset.file) ? 'mac-zip' : 'win-setup');
           var cmp = function (x, y) {
             var a = String(x || '0').split('.').map(Number), b = String(y || '0').split('.').map(Number);
             for (var i = 0; i < 3; i++) if ((a[i] || 0) !== (b[i] || 0)) return (a[i] || 0) - (b[i] || 0);

@@ -1,0 +1,10 @@
+GPU GOD: files inside GPU-GOD-Setup.exe
+Download: 305140 bytes, SHA-256 a8f71b8d3f645c4b8a5961f91b84817acacf7b1738170df87b135789b7b647f7
+5 files, 86438 bytes unpacked
+
+     bytes  path
+     28672  $PLUGINSDIR/System.dll
+     16936  $PLUGINSDIR/gpugod-setup.ps1
+     26494  $PLUGINSDIR/modern-wizard.bmp
+     14336  $PLUGINSDIR/nsDialogs.dll
+         0  $PLUGINSDIR/nsExec.dll

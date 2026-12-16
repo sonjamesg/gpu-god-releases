@@ -50,13 +50,15 @@
               <path fill="currentColor" d="M3 5.4 10.4 4.3v7.2H3V5.4zm8.4-1.25L21 2.9v8.6h-9.6V4.15zM3 12.5h7.4v7.2L3 18.6v-6.1zm8.4 0H21v8.6l-9.6-1.25V12.5z" />
             </svg>
             <h3>Windows (64-bit)</h3>
-            <p class="meta">Version <span id="win-version">1.0.2</span> · <span id="win-size">1.4 GB</span></p>
-            <a class="btn primary" id="win-download" href="https://github.com/sonjamesg/gpu-god-releases/releases/download/v1.0.2/GPU-GOD-1.0.2-win-x64-setup.exe">Download for Windows</a>
+            <p class="meta">Version <span id="win-version">1.0.3</span> · <span id="win-size">0.3 MB</span></p>
+            <a class="btn primary" id="win-download" href="https://github.com/sonjamesg/gpu-god-releases/releases/latest/download/GPU-GOD-Setup.exe">Download for Windows</a>
             <p class="note">
-              Run the installer (no admin rights needed). It isn't code-signed yet, so the first time Windows may say
-              "Windows protected your PC": click <b>More info</b>, then <b>Run anyway</b>.
+              Run the small installer (no admin rights needed). It downloads GPU GOD itself (about 150 MB) and sets it up. The AI
+              engine is then fetched inside the app: about 46 MB, or about 1 GB on a PC with an NVIDIA graphics card. It isn't
+              code-signed yet, so the first time Windows may say "Windows protected your PC": click <b>More info</b>, then
+              <b>Run anyway</b>.
             </p>
-            <p class="note muted">Needs Windows 10 or 11 (64-bit). NVIDIA graphics cards are used automatically; RTX 50-series cards need driver 570 or newer. Later updates install from inside the app.</p>
+            <p class="note muted">Needs Windows 10 or 11 (64-bit). NVIDIA graphics cards are found automatically and get the NVIDIA engine; RTX 50-series cards need driver 570 or newer. Later updates install from inside the app and keep your models.</p>
           </article>
         </div>
       </section>
@@ -83,12 +85,19 @@
             <code class="hash">5548899987983eab7730f2c0575bd87a19e27e2212c3fc35c9d4d934b8291b2b</code>
             <p class="links"><a href="safety/SHA256SUMS-GPU-GOD-1.0.0-mac-arm64.zip.txt">Checksum file</a> · <a href="https://www.virustotal.com/gui/file/5548899987983eab7730f2c0575bd87a19e27e2212c3fc35c9d4d934b8291b2b" target="_blank" rel="noopener">VirusTotal report</a> · <a href="safety/filelist-GPU-GOD-1.0.0-mac-arm64.zip.txt">Full file list (8,466 files, including macOS metadata files)</a></p>
           </article>
-          <article class="card safe-card" data-file="GPU-GOD-1.0.2-win-x64-setup.exe">
+          <article class="card safe-card" data-file="GPU-GOD-Setup.exe" data-kind="win-setup">
             <h3>Windows installer (.exe)</h3>
-            <p class="meta">GPU-GOD-1.0.2-win-x64-setup.exe · 1,380,678,993 bytes</p>
+            <p class="meta">GPU-GOD-Setup.exe · 305,140 bytes</p>
             <p class="hashlabel">SHA-256</p>
-            <code class="hash">31e64182353233e857fb13dee9755494cd27077aae56ec0c6b3f87fe37f9f7e5</code>
-            <p class="links"><a href="safety/SHA256SUMS-GPU-GOD-1.0.2-win-x64-setup.exe.txt">Checksum file</a> · <a href="https://www.virustotal.com/gui/file/31e64182353233e857fb13dee9755494cd27077aae56ec0c6b3f87fe37f9f7e5" target="_blank" rel="noopener">VirusTotal report</a> · <a href="safety/filelist-GPU-GOD-1.0.2-win-x64-setup.exe.txt">Full file list (3,651 files)</a></p>
+            <code class="hash">a8f71b8d3f645c4b8a5961f91b84817acacf7b1738170df87b135789b7b647f7</code>
+            <p class="links"><a href="safety/SHA256SUMS-GPU-GOD-Setup.exe.txt">Checksum file</a> · <a href="https://www.virustotal.com/gui/file/a8f71b8d3f645c4b8a5961f91b84817acacf7b1738170df87b135789b7b647f7" target="_blank" rel="noopener">VirusTotal report</a> · <a href="safety/filelist-GPU-GOD-Setup.exe.txt">Full file list (5 files: the installer’s own helper files)</a></p>
+          </article>
+          <article class="card safe-card" data-file="GPU-GOD-1.0.3-win-x64-app.zip" data-kind="win-app">
+            <h3>Windows program files (.zip, downloaded by the installer and by updates)</h3>
+            <p class="meta">GPU-GOD-1.0.3-win-x64-app.zip · 153,840,443 bytes</p>
+            <p class="hashlabel">SHA-256</p>
+            <code class="hash">d311bc2050a3073a0963fcc30fe4446e5605dc60a1fe61e545ef7b8db25d3ffd</code>
+            <p class="links"><a href="safety/SHA256SUMS-GPU-GOD-1.0.3-win-x64-app.zip.txt">Checksum file</a> · <a href="https://www.virustotal.com/gui/file/d311bc2050a3073a0963fcc30fe4446e5605dc60a1fe61e545ef7b8db25d3ffd" target="_blank" rel="noopener">VirusTotal report</a> · <a href="safety/filelist-GPU-GOD-1.0.3-win-x64-app.zip.txt">Full file list (53 files)</a></p>
           </article>
         </div>
         <p class="note muted">
@@ -105,13 +114,14 @@
         <p class="muted">Checked against the app's code. GPU GOD has no telemetry or analytics. It connects to the internet only for these things:</p>
         <ul class="connects">
           <li><b>Model downloads.</b> When you choose a model and click Install, the built-in Ollama engine downloads it from Ollama's model library. Nothing is downloaded until you click.</li>
+          <li><b>Windows install and AI engine.</b> The Windows installer downloads the program files from this site's GitHub releases. The first time you open GPU GOD on Windows, it checks your graphics card and, when you click Install, downloads the matching Ollama engine from the same releases (checked against its SHA-256 fingerprint). The Mac app already includes the engine.</li>
           <li><b>Update check.</b> The installed app asks the public GitHub releases page for the newest version 4 seconds after it starts and every 6 hours. An update downloads only when you click the update pill.</li>
           <li><b>Web search.</b> When web search is used, your search goes to DuckDuckGo (with Bing as the fallback), or to Brave Search, Tavily or Ollama web search if you add one of those keys.</li>
           <li><b>Cloud AI providers.</b> Only if you add your own API key and choose that provider: ChatGPT (OpenAI), Grok (xAI), Claude (Anthropic), or another OpenAI-compatible server you set up. Your keys are stored on your computer and sent only to that provider.</li>
           <li><b>Modal (cloud image generation).</b> Only if you connect your own Modal account and choose to generate images there.</li>
           <li><b>Custom image server.</b> Only if you set one up in Settings &gt; Image Generation; it can be on this computer or another address you enter.</li>
           <li><b>Optional tools you install.</b> Face Swap downloads its models from GitHub and Hugging Face, GIF face swap downloads its safety model from GitHub if it is missing (it is included in the Mac and Windows apps), and Animate downloads RIFE from GitHub. On a Mac, installing the image engine downloads uv from astral.sh if needed, and image models come from Hugging Face. These happen only when you install or use those tools.</li>
-          <li><b>Planner font.</b> The Jost font is included in the Mac and Windows apps; otherwise it is downloaded from GitHub (google/fonts) when a planner needs it.</li>
+          <li><b>Planner font.</b> The Jost font is included in the Mac app; otherwise (and on Windows) it is downloaded from GitHub (google/fonts) when a planner needs it.</li>
           <li><b>Websites you work on.</b> If you connect a WordPress site, GPU GOD talks to that site. If you ask it to read or screenshot a web page, it loads that page. Websites you build can load pictures from picsum.photos and fonts from Google Fonts when opened.</li>
         </ul>
       </section>
