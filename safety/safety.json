@@ -98,7 +98,29 @@
       "fileList": "filelist-GPU-GOD-Setup.exe.txt",
       "files": 5,
       "unpackedBytes": 86438
+    },
+    {
+      "name": "GPU-GOD-1.0.1-mac-arm64.dmg",
+      "kind": "mac-dmg",
+      "version": "1.0.1",
+      "size": 459373168,
+      "sha256": "a80079a1a067e5f0996724355bfae203b24f53177d70456473398b2263c110f2",
+      "virustotal": "https://www.virustotal.com/gui/file/a80079a1a067e5f0996724355bfae203b24f53177d70456473398b2263c110f2",
+      "fileList": "filelist-GPU-GOD-1.0.1-mac-arm64.dmg.txt",
+      "files": 3892,
+      "unpackedBytes": 1122114132
+    },
+    {
+      "name": "GPU-GOD-1.0.1-mac-arm64.zip",
+      "kind": "mac-zip",
+      "version": "1.0.1",
+      "size": 421647616,
+      "sha256": "3f8aab014198b80691751ef0aade1d22702e5157c074cc08d883be13b5326dc6",
+      "virustotal": "https://www.virustotal.com/gui/file/3f8aab014198b80691751ef0aade1d22702e5157c074cc08d883be13b5326dc6",
+      "fileList": "filelist-GPU-GOD-1.0.1-mac-arm64.zip.txt",
+      "files": 8466,
+      "unpackedBytes": 1121989295
     }
   ],
-  "generated": "2026-12-17T07:25:22.096Z"
+  "generated": "2026-12-17T07:59:14.823Z"
 }
