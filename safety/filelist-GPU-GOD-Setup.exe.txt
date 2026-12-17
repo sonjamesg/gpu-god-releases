@@ -1,5 +1,5 @@
 GPU GOD: files inside GPU-GOD-Setup.exe
-Download: 305140 bytes, SHA-256 9af62791381184ad22640a8991f899e80637930c60b504c89b76f59fce253057
+Download: 305140 bytes, SHA-256 885ff923b66bf1016f0f5a53d68a46b0ee6b57aec1db1be034a26a6f35aea71f
 5 files, 86438 bytes unpacked
 
      bytes  path

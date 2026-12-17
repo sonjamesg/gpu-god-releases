@@ -1,6 +1,72 @@
 {
   "downloads": [
     {
+      "name": "GPU-GOD-1.0.0-mac-arm64.dmg",
+      "kind": "mac-dmg",
+      "version": "1.0.0",
+      "size": 459374366,
+      "sha256": "a4c8df831d4869902c9c12f0bcc99f70c332edbf7361a22b976bcc0d51fceef6",
+      "virustotal": "https://www.virustotal.com/gui/file/a4c8df831d4869902c9c12f0bcc99f70c332edbf7361a22b976bcc0d51fceef6",
+      "fileList": "filelist-GPU-GOD-1.0.0-mac-arm64.dmg.txt",
+      "files": 3892,
+      "unpackedBytes": 1122114132
+    },
+    {
+      "name": "GPU-GOD-1.0.0-mac-arm64.zip",
+      "kind": "mac-zip",
+      "version": "1.0.0",
+      "size": 421647612,
+      "sha256": "5548899987983eab7730f2c0575bd87a19e27e2212c3fc35c9d4d934b8291b2b",
+      "virustotal": "https://www.virustotal.com/gui/file/5548899987983eab7730f2c0575bd87a19e27e2212c3fc35c9d4d934b8291b2b",
+      "fileList": "filelist-GPU-GOD-1.0.0-mac-arm64.zip.txt",
+      "files": 8466,
+      "unpackedBytes": 1121989295
+    },
+    {
+      "name": "GPU-GOD-1.0.0-win-x64-setup.exe",
+      "kind": "win-setup",
+      "version": "1.0.0",
+      "size": 1113649488,
+      "sha256": "d447b61bc4f0d85b8f78195fed7553491f14ee577184368c3c5dd66ca4133bdc",
+      "virustotal": "https://www.virustotal.com/gui/file/d447b61bc4f0d85b8f78195fed7553491f14ee577184368c3c5dd66ca4133bdc",
+      "fileList": "filelist-GPU-GOD-1.0.0-win-x64-setup.exe.txt",
+      "files": 3651,
+      "unpackedBytes": 1117053073
+    },
+    {
+      "name": "GPU-GOD-1.0.1-win-x64-setup.exe",
+      "kind": "win-setup",
+      "version": "1.0.1",
+      "size": 1113650212,
+      "sha256": "e9c69a10cf6fd3cb46f9eccb9ae3456da28ffce796cbec9abb116124db015f44",
+      "virustotal": "https://www.virustotal.com/gui/file/e9c69a10cf6fd3cb46f9eccb9ae3456da28ffce796cbec9abb116124db015f44",
+      "fileList": "filelist-GPU-GOD-1.0.1-win-x64-setup.exe.txt",
+      "files": 3651,
+      "unpackedBytes": 1117053080
+    },
+    {
+      "name": "GPU-GOD-1.0.2-win-x64-setup.exe",
+      "kind": "win-setup",
+      "version": "1.0.2",
+      "size": 1380678993,
+      "sha256": "31e64182353233e857fb13dee9755494cd27077aae56ec0c6b3f87fe37f9f7e5",
+      "virustotal": "https://www.virustotal.com/gui/file/31e64182353233e857fb13dee9755494cd27077aae56ec0c6b3f87fe37f9f7e5",
+      "fileList": "filelist-GPU-GOD-1.0.2-win-x64-setup.exe.txt",
+      "files": 3651,
+      "unpackedBytes": 2165226265
+    },
+    {
+      "name": "GPU-GOD-1.0.3-win-x64-app.zip",
+      "kind": "win-app",
+      "version": "1.0.3",
+      "size": 153840443,
+      "sha256": "d311bc2050a3073a0963fcc30fe4446e5605dc60a1fe61e545ef7b8db25d3ffd",
+      "virustotal": "https://www.virustotal.com/gui/file/d311bc2050a3073a0963fcc30fe4446e5605dc60a1fe61e545ef7b8db25d3ffd",
+      "fileList": "filelist-GPU-GOD-1.0.3-win-x64-app.zip.txt",
+      "files": 53,
+      "unpackedBytes": 342087468
+    },
+    {
       "name": "GPU-GOD-1.0.4-win-x64-app.zip",
       "kind": "win-app",
       "version": "1.0.4",
@@ -12,16 +78,27 @@
       "unpackedBytes": 342088212
     },
     {
+      "name": "GPU-GOD-1.0.5-win-x64-app.zip",
+      "kind": "win-app",
+      "version": "1.0.5",
+      "size": 153842269,
+      "sha256": "8fc312ec18296551a19cb4de0521d688bb994fc31b24fa1ece6766cdb5a22cf6",
+      "virustotal": "https://www.virustotal.com/gui/file/8fc312ec18296551a19cb4de0521d688bb994fc31b24fa1ece6766cdb5a22cf6",
+      "fileList": "filelist-GPU-GOD-1.0.5-win-x64-app.zip.txt",
+      "files": 53,
+      "unpackedBytes": 342094086
+    },
+    {
       "name": "GPU-GOD-Setup.exe",
       "kind": "win-setup",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "size": 305140,
-      "sha256": "9af62791381184ad22640a8991f899e80637930c60b504c89b76f59fce253057",
-      "virustotal": "https://www.virustotal.com/gui/file/9af62791381184ad22640a8991f899e80637930c60b504c89b76f59fce253057",
+      "sha256": "885ff923b66bf1016f0f5a53d68a46b0ee6b57aec1db1be034a26a6f35aea71f",
+      "virustotal": "https://www.virustotal.com/gui/file/885ff923b66bf1016f0f5a53d68a46b0ee6b57aec1db1be034a26a6f35aea71f",
       "fileList": "filelist-GPU-GOD-Setup.exe.txt",
       "files": 5,
       "unpackedBytes": 86438
     }
   ],
-  "generated": "2026-12-16T21:13:50.709Z"
+  "generated": "2026-12-17T07:25:22.096Z"
 }
