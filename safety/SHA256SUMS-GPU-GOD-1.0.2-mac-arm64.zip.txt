@@ -1,0 +1,1 @@
+c8f60d9d0c74ab35965f72e1bc1e6f2680cfd7af2f3914107eceffb6752db6ac  GPU-GOD-1.0.2-mac-arm64.zip
